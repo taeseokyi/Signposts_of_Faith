@@ -139,6 +139,7 @@ Start-ScheduledTask    -TaskPath '\tsyi\' -TaskName 'Signposts helper'
 | `TLS` | `on` | `off` 로 두면 http |
 | `CERT_DIR` | `server/certs` | 인증서 보관 위치 |
 | `TLS_HOSTS` | (자동) | 인증서에 더 넣을 IP·호스트명 (쉼표 구분) |
+| `TLS_CA_DIR` | (없음) | 여러 서비스가 같이 쓰는 루트 인증서 폴더. `ca.key`·`ca.crt` 를 여기서 읽고 `hosts.txt` 의 주소도 인증서에 넣습니다 |
 
 ## 파일
 
